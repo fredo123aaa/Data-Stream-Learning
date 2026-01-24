@@ -63,11 +63,19 @@ The experiments were conducted using the following primary libraries:
 ### Metric Evolution: Logistic Regression
 The following figure illustrates the stabilization of ROC-AUC and F1 scores in the CreditCard stream. 
 
+<p align="center">
+  <img src="imageFolder/fig1.png" alt="Logo" width="500"/>
+</p>
+
 ### Accuracy Comparison: Hoeffding Tree vs Adaptive Tree
 This visualization demonstrates the stability of the adaptive version against the initial high but fluctuating accuracy of the standard tree. 
 
 ###CapyMOA Benchmark: RBFm100k
 Performance comparison of HAT, HT, ARF, and Naive Bayes on the RBF stream. 
+
+<p align="center">
+  <img src="imageFolder/fig2.png" alt="Logo" width="500"/>
+</p>
 
 ###CapyMOA Benchmark: Electricity Dataset
 Windowed accuracy results for binary classification on the NSW electricity market data. 
